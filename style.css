@@ -1,0 +1,29 @@
+/* Style untuk Scoreboard Turnamen Mahjong */
+:root{--bg:#f6f3ec;--card:#fff;--ink:#1d2b24;--mut:#6b756f;--line:#e2ddd0;--acc:#1f7a55;--accbg:#e3f3ea;--gold:#c8961e;--bad:#b3392f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a16;--card:#1b2620;--ink:#eaf1ec;--mut:#92a199;--line:#2c3a32;--acc:#4fc58f;--accbg:#1d3a2c;--gold:#e2b44a;--bad:#e8776d}}
+:root[data-theme="dark"]{--bg:#121a16;--card:#1b2620;--ink:#eaf1ec;--mut:#92a199;--line:#2c3a32;--acc:#4fc58f;--accbg:#1d3a2c;--gold:#e2b44a;--bad:#e8776d}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:0}h2{font-size:16px;margin:0 0 10px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.badge{font-size:12px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:860px){.grid{grid-template-columns:1.5fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 12px}
+button.on,button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+button.dng{color:var(--bad)}
+.tables{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.tbl{border:1px solid var(--line);border-radius:10px;padding:10px}
+.tbl h3{margin:0 0 6px;font-size:14px;color:var(--mut)}
+.pl{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 6px;border-radius:6px}
+.pl.w{background:var(--accbg);font-weight:600}
+.ctl{display:flex;align-items:center;gap:6px}.ctl button{padding:2px 9px}.n{min-width:18px;text-align:center;font-variant-numeric:tabular-nums}
+textarea{width:100%;min-height:200px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink);font:inherit}
+table{width:100%;border-collapse:collapse}th,td{padding:6px 4px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:12px;color:var(--mut)}td.c,th.c{text-align:center}
+.r1 td:first-child{color:var(--gold);font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.note{color:var(--mut);font-size:13px;margin:6px 0}
+.wrap{overflow-x:auto}
